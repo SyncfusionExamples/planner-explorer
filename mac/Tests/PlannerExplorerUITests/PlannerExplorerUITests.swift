@@ -126,6 +126,16 @@ final class PlannerExplorerUITests: XCTestCase {
         (try? FileManager.default.contentsOfDirectory(atPath: repo.appendingPathComponent(rel).path))?.filter { !$0.hasPrefix(".") && $0 != "AGENTS.md" && $0 != "CLAUDE.md" } ?? []
     }
 
+    private func chooseViewMenu(_ title: String) {
+        app.menuBars.menuBarItems["View"].click()
+        app.menuBars.menuItems[title].click()
+    }
+
+    /// The window's own button with this label. `app.buttons` also matches Touch Bar buttons, which can't be clicked.
+    private func windowButton(_ label: String) -> XCUIElement {
+        app.windows.descendants(matching: .button).matching(NSPredicate(format: "label == %@", label)).firstMatch
+    }
+
     /// File › New Feature/Bug/Task, type a title, Create.
     private func newItem(_ menuTitle: String, _ title: String) {
         app.menuBars.menuBarItems["File"].click()
@@ -188,10 +198,11 @@ final class PlannerExplorerUITests: XCTestCase {
         launch("seeded")
         tap("folder:.plans/features")
         XCTAssertTrue(element("item:FEAT-0002").waitForExistence(timeout: 5))
-        app.typeKey("d", modifierFlags: [.command, .option])
+        // The menu item, not ⌥⌘D: macOS uses that shortcut for hiding the Dock.
+        chooseViewMenu("Hide Done Items")
         waitFor(5, "done item hidden") { !element("item:FEAT-0002").exists }
         XCTAssertTrue(element("item:FEAT-0001").exists)
-        app.typeKey("d", modifierFlags: [.command, .option])
+        chooseViewMenu("Hide Done Items")
         waitFor(5, "done item shown again") { element("item:FEAT-0002").exists }
     }
 
@@ -200,7 +211,8 @@ final class PlannerExplorerUITests: XCTestCase {
         tap("spec:spec.md")
         app.typeKey("/", modifierFlags: [.command])            // Preview
         waitFor(15, "Mermaid rendered as SVG") { element("diagramCount").exists }
-        XCTAssertEqual(element("diagramCount").label, "1 diagram")
+        let count = element("diagramCount")
+        XCTAssertEqual((count.value as? String) ?? count.label, "1 diagram")
         app.typeKey("/", modifierFlags: [.command])            // back to Source
         app.typeKey("/", modifierFlags: [.command, .control])  // Split
         waitFor(15, "Split shows the preview") { element("diagramCount").exists }
@@ -347,14 +359,14 @@ final class PlannerExplorerUITests: XCTestCase {
         tap("reject:1")
         app.typeKey(.escape, modifierFlags: [])
         XCTAssertTrue(text("Discard all proposed changes?").waitForExistence(timeout: 5), "confirmation")
-        app.buttons["Cancel"].firstMatch.click()
+        windowButton("Cancel").click()
         waitFor(5, "confirmation closed") { !text("Discard all proposed changes?").exists }
         XCTAssertTrue(element("applyReview").exists, "the review closed on Cancel")
         XCTAssertEqual(reviewCount, "2 of 3 changes accepted", "Cancel lost the decisions")
         app.typeKey(.escape, modifierFlags: [])
         XCTAssertTrue(text("Discard all proposed changes?").waitForExistence(timeout: 5), "confirmation")
         // The alert's Discard, not the sheet's own Discard button behind it.
-        app.buttons.matching(NSPredicate(format: "label == 'Discard' AND identifier != 'discardReview'")).firstMatch.click()
+        app.windows.descendants(matching: .button).matching(NSPredicate(format: "label == 'Discard' AND identifier != 'discardReview'")).firstMatch.click()
         waitFor(5, "review closed") { !element("applyReview").exists }
         XCTAssertEqual(file(loginPath), before)
     }
@@ -374,7 +386,7 @@ final class PlannerExplorerUITests: XCTestCase {
 
     func testWebToggle() {
         launch("seeded")
-        app.typeKey("l", modifierFlags: [.command, .shift])    // assistant panel
+        showAssistant()
         let toggle = element("webToggle")
         XCTAssertTrue(toggle.waitForExistence(timeout: 5))
         XCTAssertEqual(toggle.value as? String, "on")
@@ -441,7 +453,7 @@ final class PlannerExplorerUITests: XCTestCase {
         waitFor(5, "link inserted and saved") { file(readme)?.contains("[sample.pdf](attachments/sample.pdf)") == true }
         XCTAssertTrue(file(readme)!.contains("kind: pdf"), "front matter doesn't list the PDF")
         element("documentTabs").radioButtons["Attachments"].firstMatch.click()
-        let shown = app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'sample.pdf' OR value CONTAINS 'sample.pdf'")).firstMatch
+        let shown = element("attachmentsTable").staticTexts["sample.pdf"].firstMatch
         XCTAssertTrue(shown.waitForExistence(timeout: 5), "Attachments tab doesn't show the file")
     }
 
