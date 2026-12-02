@@ -1,0 +1,40 @@
+---
+source: tui/tests/ui.rs
+expression: screen(&mut app)
+---
+ Planner Explorer  demo-repo  Filter: All  View: Split  Web: on  ?: help
+┌ 1 Folders ─────────────────────────┐┏ 3 Source  Split  Preview  .plans/features/FEAT-glad-osprey-68KD-order-flow/READ┓
+│★ All items                         │┃FEAT-glad-osprey-68KD · proposed · not approved · 0/0 checked · 0 attachments   ┃
+│◆ spec.md                           │┃<!-- One checkbox per requirement. Agen│                                        ┃
+│▸ .plans/                           │┃ts check a box only when that requireme│  [ ]                                   ┃
+│  ▸ bugs/                           │┃nt is fully implemented. -->           │                                        ┃
+│  ▸ features/ (1)                   │┃- [ ]                                  │Acceptance criteria                     ┃
+│  ▸ tasks/                          │┃                                       │                                        ┃
+│  src/                              │┃## Acceptance criteria                 │  [ ]                                   ┃
+│                                    │┃                                       │                                        ┃
+│                                    │┃- [ ]                                  │Design notes                            ┃
+│                                    │┃                                       │                                        ┃
+│                                    │┃## Design notes                        │ diagram  mermaid · press o to open the ┃
+│                                    │┃                                       ││ graph TD                              ┃
+└────────────────────────────────────┘┃```mermaid  diagram                    ││   Cart --> Checkout                   ┃
+┌ 2 Items · All items · All ─────────┐┃graph TD                               ││   Checkout --> Paid                   ┃
+│   FEAT-glad-osprey-68KD  proposed  │┃  Cart --> Checkout                    │                                        ┃
+│   Order flow                       │┃  Checkout --> Paid                    │See BUG-0001 for the old flow.          ┃
+│                                    │┃```                                    │                                        ┃
+│                                    │┃                                       │Out of scope                            ┃
+│                                    │┃See **BUG-0001** for the old flow.     │                                        ┃
+│                                    │┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+│                                    │┌ 4 Assistant  Web: on  $0.0000 · Auto (picked when a conversation starts) ──────┐
+│                                    ││Ask about the open item or spec, or press c (Complete with AI), x (Expand Spec) │
+│                                    ││or p (Check Progress) in another pane. ? explains the model choice.             │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││> press 4 or Tab here to chat                                                   │
+└────────────────────────────────────┘└────────────────────────────────────────────────────────────────────────────────┘
+ Tab/Shift+Tab: panes · n: new · a: approve · h: filter · ?: help · q: quit

@@ -1,0 +1,40 @@
+---
+source: tui/tests/ui.rs
+expression: screen(&mut app)
+---
+ Planner Explorer  demo-repo  Filter: All  View: Source  Web: on  ?: help
+ Set Up  This repo has no spec.md or .plans/ folder. Press S to create them (.plans/ gets features/, bugs/, tasks/).
+┌ 1 Folders ─────────────────────────┐┌ 3 Editor ──────────────────────────────────────────────────────────────────────┐
+│★ All items                         ││Select an item or a spec.                                                       │
+│  src/                              ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+│                                    ││                                                                                │
+└────────────────────────────────────┘│                                                                                │
+┏ 2 Items · All items · All ━━━━━━━━━┓│                                                                                │
+┃No items yet. Press n to create one.┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃└────────────────────────────────────────────────────────────────────────────────┘
+┃                                    ┃┌ 4 Assistant  Web: on  $0.0000 · Auto (picked when a conversation starts) ──────┐
+┃                                    ┃│The assistant needs your OpenRouter API key. Everything else works without one. │
+┃                                    ┃│Get a key at https://openrouter.ai/keys, then press , (Settings) and paste it,  │
+┃                                    ┃│or run: planner-explorer config set-key                                         │
+┃                                    ┃│Without a secret store (for example on a headless Linux box), set the           │
+┃                                    ┃│OPENROUTER_API_KEY environment variable instead.                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│> press 4 or Tab here to chat                                                   │
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛└────────────────────────────────────────────────────────────────────────────────┘
+ Tab/Shift+Tab: panes · n: new · a: approve · h: filter · ?: help · q: quit

@@ -1,0 +1,40 @@
+---
+source: tui/tests/ui.rs
+expression: screen(&mut app)
+---
+ Planner Explorer  demo-repo  Filter: Open  View: Source  Web: on  ?: help
+┌ 1 Folders ─────────────────────────┐┌ 3 Source  Split  Preview  .plans/tasks/TASK-lunar-zebra-6BGX-set-up-ci/README.m┐
+│★ All items                         ││TASK-lunar-zebra-6BGX · todo · not approved · 0/0 checked · 0 attachments       │
+│◆ spec.md                           ││---                                                                             │
+│▸ .plans/                           ││id: TASK-lunar-zebra-6BGX                                                       │
+│  ▸ bugs/ (1)                       ││type: task                                                                      │
+│  ▸ features/ (1)                   ││title: Set up CI                                                                │
+│  ▸ tasks/ (1)                      ││status: todo                                                                    │
+│  src/                              ││done: no                                                                        │
+│                                    ││approved: no                                                                    │
+│                                    ││priority: medium                                                                │
+│                                    ││created: 2026-11-27                                                             │
+│                                    ││updated: 2026-11-27                                                             │
+│                                    ││attachments: []                                                                 │
+└────────────────────────────────────┘│---                                                                             │
+┏ 2 Items · All items · Open ━━━━━━━━┓│                                                                                │
+┃   TASK-lunar-zebra-6BGX  todo      ┃│# Set up CI                                                                     │
+┃   Set up CI                        ┃│                                                                                │
+┃                                    ┃│## Summary                                                                      │
+┃                                    ┃│                                                                                │
+┃                                    ┃│<!-- One or two sentences: what needs doing and why. Tasks are work that is neit│
+┃                                    ┃└────────────────────────────────────────────────────────────────────────────────┘
+┃                                    ┃┌ 4 Assistant  Web: on  $0.0000 · Auto (picked when a conversation starts) ──────┐
+┃                                    ┃│Ask about the open item or spec, or press c (Complete with AI), x (Expand Spec) │
+┃                                    ┃│or p (Check Progress) in another pane. ? explains the model choice.             │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│> press 4 or Tab here to chat                                                   │
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛└────────────────────────────────────────────────────────────────────────────────┘
+ Showing open items

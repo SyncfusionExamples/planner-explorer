@@ -1,0 +1,19 @@
+Planner Explorer
+Copyright 2026 Syncfusion, Inc.
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product bundles third-party software:
+
+- markdown-it (MIT), markdown-it-task-lists (ISC), markdown-it-footnote (MIT)
+- Mermaid (MIT)
+- KaTeX (MIT), including the KaTeX fonts (MIT)
+- highlight.js (BSD-3-Clause)
+- DOMPurify (used under its Apache-2.0 option; Copyright Cure53 and other contributors)
+- github-markdown-css (MIT)
+- Rust crates listed in THIRD_PARTY_LICENSES.md
+
+DOMPurify is distributed under the Apache License 2.0 / Mozilla Public License 2.0 dual license; Planner
+Explorer uses it under the Apache License 2.0.
+
+See THIRD_PARTY_LICENSES.md for the full license texts.

@@ -1,0 +1,40 @@
+---
+source: tui/tests/ui.rs
+expression: screen(&mut app)
+---
+ Planner Explorer  demo-repo  Filter: All  View: Source  Web: on  ?: help
+┌ 1 Folders ─────────────────────────┐┌ 3 Source  Split  Preview  .plans/bugs/BUG-sunny-sparrow-D6M2-login-fails-on-emp┐
+│★ All items                         ││BUG-sunny-sparrow-D6M2 · open · not approved · 0/4 checked · 0 attachments      │
+│◆ spec.md                           ││---                                                                             │
+│▸ .plans/                           ││id: BUG-sunny-sparrow-D6M2                                                      │
+│  ▸ bugs/ (1)                       ││type: bug                                                                       │
+│  ▸ features/ (1)                   ││title: Login fails on empty password                                            │
+│  ▸ tasks/                          ││status: open                                                                    │
+│  src/                              ││fix: none                                                                       │
+│                                    ││verified: no                                                                    │
+│                                    ││approved: no                                                                    │
+│                                    ││priority: medium                                                                │
+│                                    ││created: 2026-11-27                                                             │
+│                                    ││updated: 2026-11-27                                                             │
+└────────────────────────────────────┘│attachments: []                                                                 │
+┏ 2 Items · .plans/bugs/ · All ━━━━━━┓│---                                                                             │
+┃   BUG-sunny-sparrow-D6M2  open 0/4 ┃│                                                                                │
+┃   Login fails on empty password    ┃│# Login fails on empty password                                                 │
+┃                                    ┃│                                                                                │
+┃                                    ┃│## Summary                                                                      │
+┃                                    ┃│                                                                                │
+┃                                    ┃└────────────────────────────────────────────────────────────────────────────────┘
+┃                                    ┃┌ 4 Assistant  Web: on  $0.0000 · Auto (picked when a conversation starts) ──────┐
+┃                                    ┃│Ask about the open item or spec, or press c (Complete with AI), x (Expand Spec) │
+┃                                    ┃│or p (Check Progress) in another pane. ? explains the model choice.             │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│> press 4 or Tab here to chat                                                   │
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛└────────────────────────────────────────────────────────────────────────────────┘
+ Created BUG-sunny-sparrow-D6M2 in .plans/bugs

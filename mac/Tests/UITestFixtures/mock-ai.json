@@ -1,0 +1,114 @@
+{
+  "models": {
+    "data": [
+      {
+        "id": "anthropic/claude-sonnet-5.5",
+        "name": "Claude Sonnet 5.5",
+        "created": 300,
+        "pricing": {
+          "prompt": "0.000003",
+          "completion": "0.000015"
+        },
+        "architecture": {
+          "input_modalities": [
+            "text",
+            "image",
+            "file"
+          ]
+        }
+      },
+      {
+        "id": "openai/gpt-6.1-sol",
+        "name": "GPT 6.1 Sol",
+        "created": 310,
+        "pricing": {
+          "prompt": "0.000002",
+          "completion": "0.000012"
+        },
+        "architecture": {
+          "input_modalities": [
+            "text",
+            "image"
+          ]
+        }
+      },
+      {
+        "id": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "created": 320,
+        "pricing": {
+          "prompt": "0.000005",
+          "completion": "0.000025"
+        },
+        "architecture": {
+          "input_modalities": [
+            "text",
+            "image",
+            "file"
+          ]
+        }
+      },
+      {
+        "id": "openai/gpt-6.1-astra",
+        "name": "GPT 6.1 Astra",
+        "created": 330,
+        "pricing": {
+          "prompt": "0.000004",
+          "completion": "0.00002"
+        }
+      }
+    ]
+  },
+  "responses": [
+    {
+      "text": "Let me ask first. ",
+      "tool_calls": [
+        {
+          "name": "ask_user",
+          "arguments": {
+            "questions": [
+              {
+                "question": "How do users sign in?",
+                "options": [
+                  "Email and password",
+                  "Single sign-on"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "cost": 0.001
+    },
+    {
+      "text": "Here is my proposal. ",
+      "tool_calls": [
+        {
+          "name": "edit_file",
+          "arguments": {
+            "path": ".plans/features/FEAT-0001-login/README.md",
+            "old": "<!-- One or two sentences: what this feature does and who it is for. -->",
+            "new": "UI test summary: users sign in with email and password."
+          }
+        },
+        {
+          "name": "edit_file",
+          "arguments": {
+            "path": ".plans/features/FEAT-0001-login/README.md",
+            "old": "<!-- Agents append one dated entry per work session, newest last. -->",
+            "new": "<!-- Agents append one dated entry per work session, newest last. -->\n\nUI test log line."
+          }
+        }
+      ],
+      "cost": 0.002
+    },
+    {
+      "text": "I proposed a summary and a log line.",
+      "cost": 0.0005
+    },
+    {
+      "text": "Answer without web.",
+      "cost": 0.0001
+    }
+  ]
+}

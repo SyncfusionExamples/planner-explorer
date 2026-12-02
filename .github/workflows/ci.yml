@@ -1,0 +1,42 @@
+# SPDX-License-Identifier: Apache-2.0
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    env:
+      PLANNER_EXPLORER_KEYRING: "off"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Install cargo-deny
+        uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-deny
+      - name: Install XcodeGen
+        if: runner.os == 'macOS'
+        run: brew install xcodegen
+      - name: Enable UI automation without a password (macOS UI tests)
+        if: runner.os == 'macOS'
+        run: sudo automationmodetool enable-automationmode-without-authentication || true
+      - name: Linux packages for the secret store and the terminal app
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y pkg-config
+      - name: Tests (core, front ends, UI tests, cargo deny)
+        run: ./build.sh test
+      - name: Self-tests
+        run: ./build.sh selftest
+      - name: cargo deny (all checks)
+        run: cargo deny check

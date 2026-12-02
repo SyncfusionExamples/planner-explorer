@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: Apache-2.0
+# Keep LF line endings on every platform: Windows checkouts with core.autocrlf=true would otherwise rewrite
+# text files with CRLF, which breaks build.sh under Git Bash, byte offsets in test fixtures, and snapshots.
+* text=auto eol=lf
+
+# Generated; quotes upstream license texts verbatim, some of which use CRLF.
+THIRD_PARTY_LICENSES.md -text
+
+# Binary files: never convert.
+*.pdf binary
+*.png binary
+*.ico binary
+*.icns binary
+*.ttf binary
+*.woff binary
+*.woff2 binary
+*.doc binary
+*.docx binary
+*.xlsx binary
+*.pptx binary
+*.zip binary

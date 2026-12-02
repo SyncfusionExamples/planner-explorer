@@ -1,0 +1,55 @@
+[package]
+name = "planner-core"
+description = "Core logic for Planner Explorer: planner folders, items, ids, front matter, attachments and the OpenRouter assistant."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lib]
+name = "planner_core"
+crate-type = ["lib", "staticlib", "cdylib"]
+
+[[bin]]
+name = "uniffi-bindgen"
+path = "uniffi-bindgen.rs"
+required-features = ["bindgen"]
+
+[features]
+# UniFFI bindings for the macOS app (`./build.sh mac` turns this on). Off for the TUI and the Windows app.
+ffi = ["dep:uniffi"]
+bindgen = ["ffi", "uniffi/cli"]
+
+[dependencies]
+uniffi = { version = "0.29.5", features = ["tokio"], optional = true }
+serde = { version = "1", features = ["derive"] }
+serde_yaml = "0.9"
+serde_json = "1"
+toml = "0.9"
+thiserror = "2"
+time = { version = "0.3", features = ["local-offset", "formatting", "parsing", "macros"] }
+tokio = { version = "1", features = ["rt-multi-thread", "sync", "time", "macros"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls-manual-roots-no-provider", "json", "stream", "http2", "charset"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+rustls-platform-verifier = "0.6"
+notify = "8"
+ignore = "0.4"
+regex = "1"
+similar = "2"
+zip = { version = "9.0.5", default-features = false, features = ["deflate"] }
+quick-xml = "0.42"
+lopdf = { version = "0.47", default-features = false }
+pulldown-cmark = { version = "0.13", default-features = false }
+base64 = "0.22"
+resvg = { version = "0.45", default-features = false, features = ["text", "system-fonts", "memmap-fonts"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+keyring = { version = "3", features = ["apple-native"] }
+[target.'cfg(windows)'.dependencies]
+keyring = { version = "3", features = ["windows-native"] }
+[target.'cfg(all(unix, not(target_os = "macos")))'.dependencies]
+keyring = { version = "3", features = ["async-secret-service", "tokio", "crypto-rust"] }
+
+[dev-dependencies]
+tempfile = "3"

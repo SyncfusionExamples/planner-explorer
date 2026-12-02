@@ -1,0 +1,34 @@
+[package]
+name = "planner-explorer-cli"
+description = "Planner Explorer in the terminal: browse and edit specs, features, bugs and tasks, with the OpenRouter assistant."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[lib]
+name = "planner_tui"
+path = "src/lib.rs"
+
+[[bin]]
+name = "planner-explorer"
+path = "src/main.rs"
+
+[dependencies]
+planner-core = { path = "../core" }
+# ratatui 0.29 / crossterm 0.28 is the pair tui-textarea 0.7 and ratatui-image 8.0 are built for.
+ratatui = "0.29"
+crossterm = "0.28"
+tui-textarea = { version = "0.7", features = ["search"] }
+ratatui-image = { version = "=8.0.1", default-features = false, features = ["crossterm"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "webp"] }
+clap = { version = "4.5", features = ["derive"] }
+serde_json = "1"
+pulldown-cmark = { version = "0.13", default-features = false }
+unicode-width = "0.2"
+tokio = { version = "1", features = ["sync"] }
+
+[dev-dependencies]
+insta = { version = "1", features = ["filters"] }
+tempfile = "3"

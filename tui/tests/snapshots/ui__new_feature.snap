@@ -1,0 +1,40 @@
+---
+source: tui/tests/ui.rs
+expression: screen(&mut app)
+---
+ Planner Explorer  demo-repo  Filter: All  View: Source  Web: on  ?: help
+┌ 1 Folders ─────────────────────────┐┌ 3 Source  Split  Preview  .plans/features/FEAT-glad-osprey-68KD-checkout-with-a┐
+│★ All items                         ││FEAT-glad-osprey-68KD · proposed · not approved · 0/0 checked · 0 attachments   │
+│◆ spec.md                           ││---                                                                             │
+│▸ .plans/                           ││id: FEAT-glad-osprey-68KD                                                       │
+│  ▸ bugs/                           ││type: feature                                                                   │
+│  ▸ features/ (1)                   ││title: Checkout with Apple Pay                                                  │
+│  ▸ tasks/                          ││status: proposed                                                                │
+│  src/                              ││implementation: none                                                            │
+│                                    ││approved: no                                                                    │
+│                                    ││priority: medium                                                                │
+│                                    ││created: 2026-11-27                                                             │
+│                                    ││updated: 2026-11-27                                                             │
+│                                    ││attachments: []                                                                 │
+└────────────────────────────────────┘│---                                                                             │
+┏ 2 Items · .plans/features/ · All ━━┓│                                                                                │
+┃   FEAT-glad-osprey-68KD  proposed  ┃│# Checkout with Apple Pay                                                       │
+┃   Checkout with Apple Pay          ┃│                                                                                │
+┃                                    ┃│## Summary                                                                      │
+┃                                    ┃│                                                                                │
+┃                                    ┃│<!-- One or two sentences: what this feature does and who it is for. -->        │
+┃                                    ┃└────────────────────────────────────────────────────────────────────────────────┘
+┃                                    ┃┌ 4 Assistant  Web: on  $0.0000 · Auto (picked when a conversation starts) ──────┐
+┃                                    ┃│Ask about the open item or spec, or press c (Complete with AI), x (Expand Spec) │
+┃                                    ┃│or p (Check Progress) in another pane. ? explains the model choice.             │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│> press 4 or Tab here to chat                                                   │
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛└────────────────────────────────────────────────────────────────────────────────┘
+ Created FEAT-glad-osprey-68KD in .plans/features

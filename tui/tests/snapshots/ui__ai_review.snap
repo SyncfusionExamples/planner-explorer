@@ -1,0 +1,40 @@
+---
+source: tui/tests/ui.rs
+expression: screen(&mut app)
+---
+ Planner Explorer  demo-repo  Filter: All  View: Source  Web: on  ?: help
+┌╔ Review proposed changes ═══════════════════════════════════════════════════════════════════════════════════════════╗┐
+│║File 1 of 1: .plans/features/FEAT-glad-osprey-68KD-express-checkout/README.md                                       ║│
+│║▶ hunk 1 @@ -15,7 +15,7 @@   undecided                                                                              ║│
+│║                                                                                                                    ║│
+│║ ## Summary                                                                                                         ║│
+│║                                                                                                                    ║│
+│║-<!-- One or two sentences: what this feature does and who it is for. -->                                           ║│
+│║+Returning shoppers pay in one step with a saved card.                                                              ║│
+│║                                                                                                                    ║│
+│║ ## Motivation                                                                                                      ║│
+│║                                                                                                                    ║│
+│║  hunk 2 @@ -37,3 +37,5 @@   undecided                                                                              ║│
+│║ ## Implementation log                                                                                              ║│
+└║                                                                                                                    ║│
+┏║ <!-- Agents append one dated entry per work session, newest last. -->                                              ║│
+┃║+                                                                                                                   ║│
+┃║+- 2026-11-27: Drafted with the assistant.                                                                          ║│
+┃║                                                                                                                    ║│
+┃║                                                                                                                    ║│
+┃║                                                                                                                    ║│
+┃║                                                                                                                    ║┘
+┃║                                                                                                                    ║┐
+┃║                                                                                                                    ║│
+┃║                                                                                                                    ║│
+┃║                                                                                                                    ║│
+┃║                                                                                                                    ║│
+┃║                                                                                                                    ║│
+┃║                                                                                                                    ║│
+┃║                                                                                                                    ║│
+┃║                                                                                                                    ║│
+┃║                                                                                                                    ║│
+┃║                                                                                                                    ║│
+┃║                                                                                                                    ║│
+┗╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝┘
+ Complete with AI…

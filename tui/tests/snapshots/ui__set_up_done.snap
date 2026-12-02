@@ -1,0 +1,40 @@
+---
+source: tui/tests/ui.rs
+expression: screen(&mut app)
+---
+ Planner Explorer  demo-repo  Filter: All  View: Source  Web: on  ?: help
+┌ 1 Folders ─────────────────────────┐┌ 3 Source  Split  Preview  spec.md ─────────────────────────────────────────────┐
+│★ All items                         ││Spec · 0 attachments in spec-assets/                                            │
+│◆ spec.md                           ││# demo-repo                                                                     │
+│▸ .plans/                           ││                                                                                │
+│  ▸ bugs/                           ││<!-- One paragraph: what this product is, who it is for and why it exists. -->  │
+│  ▸ features/                       ││                                                                                │
+│  ▸ tasks/                          ││## Purpose                                                                      │
+│  src/                              ││                                                                                │
+│                                    ││<!-- The problem, the solution, the goals and the non-goals. -->                │
+│                                    ││                                                                                │
+│                                    ││## Users                                                                        │
+│                                    ││                                                                                │
+│                                    ││<!-- Who uses it and what they need from it. -->                                │
+└────────────────────────────────────┘│                                                                                │
+┏ 2 Items · spec.md · All ━━━━━━━━━━━┓│## Requirements                                                                 │
+┃The spec is open in the editor.     ┃│                                                                                │
+┃                                    ┃│<!-- The main capabilities. Detailed, testable requirements go in feature items.│
+┃                                    ┃│ -->                                                                            │
+┃                                    ┃│                                                                                │
+┃                                    ┃│## Architecture                                                                 │
+┃                                    ┃└────────────────────────────────────────────────────────────────────────────────┘
+┃                                    ┃┌ 4 Assistant  Web: on  $0.0000 · Auto (picked when a conversation starts) ──────┐
+┃                                    ┃│The assistant needs your OpenRouter API key. Everything else works without one. │
+┃                                    ┃│Get a key at https://openrouter.ai/keys, then press , (Settings) and paste it,  │
+┃                                    ┃│or run: planner-explorer config set-key                                         │
+┃                                    ┃│Without a secret store (for example on a headless Linux box), set the           │
+┃                                    ┃│OPENROUTER_API_KEY environment variable instead.                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│> press 4 or Tab here to chat                                                   │
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛└────────────────────────────────────────────────────────────────────────────────┘
+ Set Up created spec.md and .plans/ with features/, bugs/ and tasks/

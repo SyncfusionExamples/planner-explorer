@@ -1,0 +1,40 @@
+---
+source: tui/tests/ui.rs
+expression: screen(&mut app)
+---
+ Planner Explorer  demo-repo  Filter: All  View: Source  Web: on  ?: help
+┌ 1 Folders ─────────────────────────┐┌ 3 Source  Split  Preview  spec.md ─────────────────────────────────────────────┐
+│★ All items                         ││Spec · 0 attachments in spec-assets/                                            │
+│◆ spec.md                           ││# demo-repo                                                                     │
+│▸ .plans/                           ││                                                                                │
+│  ▸ bugs/                           ││<!-- One paragraph: what this product is, who it is for and why it exists. -->  │
+│  ▸ features/                       ││                                                                                │
+│  ▸ tasks/       ╔ Settings ════════════════════════════════════════════════════════════════════════╗                 │
+│  src/           ║> OpenRouter API key         not set                                              ║                 │
+│                 ║  Test the key               Enter calls GET /api/v1/key                          ║>                │
+│                 ║  Model                      auto                                                 ║                 │
+│                 ║  Web access                 on                                                   ║                 │
+│                 ║  Blend weight, prompt       3                                                    ║                 │
+│                 ║  Blend weight, completion   1                                                    ║                 │
+└─────────────────║  Expand Spec instruction    Expand this spec. Ask any questions in an interacti… ║                 │
+┏ 2 Items · spec.m║  Remove the stored key                                                           ║                 │
+┃The spec is open ║                                                                                  ║                 │
+┃                 ║                                                                                  ║in feature items.│
+┃                 ║                                                                                  ║                 │
+┃                 ║                                                                                  ║                 │
+┃                 ║                                                                                  ║                 │
+┃                 ║                                                                                  ║─────────────────┘
+┃                 ║                                                                                  ║on starts) ──────┐
+┃                 ║                                                                                  ║rks without one. │
+┃                 ║                                                                                  ║) and paste it,  │
+┃                 ║                                                                                  ║                 │
+┃                 ║↑↓ choose · Enter change · Esc close                                              ║et the           │
+┃                 ╚══════════════════════════════════════════════════════════════════════════════════╝                 │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│> press 4 or Tab here to chat                                                   │
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛└────────────────────────────────────────────────────────────────────────────────┘
+ Tab/Shift+Tab: panes · n: new · a: approve · h: filter · ?: help · q: quit

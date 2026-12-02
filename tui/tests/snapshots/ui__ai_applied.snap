@@ -1,0 +1,40 @@
+---
+source: tui/tests/ui.rs
+expression: screen(&mut app)
+---
+ Planner Explorer  demo-repo  Filter: All  View: Source  Web: on  ?: help
+┌ 1 Folders ─────────────────────────┐┌ 3 Source  Split  Preview  .plans/features/FEAT-glad-osprey-68KD-express-checkou┐
+│★ All items                         ││FEAT-glad-osprey-68KD · proposed · not approved · 0/0 checked · 0 attachments   │
+│◆ spec.md                           ││---                                                                             │
+│▸ .plans/                           ││id: FEAT-glad-osprey-68KD                                                       │
+│  ▸ bugs/                           ││type: feature                                                                   │
+│  ▸ features/ (1)                   ││title: Express checkout                                                         │
+│  ▸ tasks/                          ││status: proposed                                                                │
+│  src/                              ││implementation: none                                                            │
+│                                    ││approved: no                                                                    │
+│                                    ││priority: medium                                                                │
+│                                    ││created: 2026-11-27                                                             │
+│                                    ││updated: 2026-11-27                                                             │
+│                                    ││attachments: []                                                                 │
+└────────────────────────────────────┘│---                                                                             │
+┏ 2 Items · All items · All ━━━━━━━━━┓│                                                                                │
+┃   FEAT-glad-osprey-68KD  proposed  ┃│# Express checkout                                                              │
+┃   Express checkout                 ┃│                                                                                │
+┃                                    ┃│## Summary                                                                      │
+┃                                    ┃│                                                                                │
+┃                                    ┃│Returning shoppers pay in one step with a saved card.                           │
+┃                                    ┃└────────────────────────────────────────────────────────────────────────────────┘
+┃                                    ┃┌ 4 Assistant  Web: on  $0.0037 · Auto · openai/gpt-6.1-sol · $4.50 / M tokens (b┐
+┃                                    ┃│You: Complete with AI                                                           │
+┃                                    ┃│Let me ask one question first.                                                  │
+┃                                    ┃│· Asked 1 question                                                              │
+┃                                    ┃│You: Who uses express checkout? → Returning shoppers                            │
+┃                                    ┃│I filled in the summary and the log.                                            │
+┃                                    ┃│· Proposed a change to                                                          │
+┃                                    ┃│.plans/features/FEAT-glad-osprey-68KD-express-checkout/README.md                │
+┃                                    ┃│Review the two changes.                                                         │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│> press 4 or Tab here to chat                                                   │
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛└────────────────────────────────────────────────────────────────────────────────┘
+ Wrote .plans/features/FEAT-glad-osprey-68KD-express-checkout/README.md

@@ -1,0 +1,108 @@
+# SPDX-License-Identifier: Apache-2.0
+# XcodeGen project for the macOS app. `./build.sh mac` builds the Rust core, generates the project and builds it.
+name: PlannerExplorer
+options:
+  bundleIdPrefix: com.syncfusion
+  organizationName: Syncfusion, Inc.
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MACOSX_DEPLOYMENT_TARGET: "26.0"
+    ARCHS: arm64
+    ONLY_ACTIVE_ARCH: YES
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGN_STYLE: Manual
+    ENABLE_HARDENED_RUNTIME: NO
+    SWIFT_STRICT_CONCURRENCY: minimal
+targets:
+  MarkdownCore:
+    type: framework
+    platform: macOS
+    sources: [Sources/MarkdownCore]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.syncfusion.PlannerExplorer.markdowncore
+        GENERATE_INFOPLIST_FILE: YES
+  PlannerExplorer:
+    type: application
+    platform: macOS
+    sources:
+      - Sources/PlannerExplorer
+      - Sources/Generated
+      - path: ../shared/preview
+        type: folder
+        buildPhase: resources
+      - path: Resources/Assets.xcassets
+      - path: ../THIRD_PARTY_LICENSES.md
+        buildPhase: resources
+    dependencies:
+      - target: MarkdownCore
+      - framework: ../core/build/PlannerCoreFFI.xcframework
+        embed: false
+    preBuildScripts:
+      - name: Build Rust core
+        script: |
+          if [ "$CONFIGURATION" = "Debug" ]; then "$SRCROOT/../build.sh" core-swift --debug; else "$SRCROOT/../build.sh" core-swift --release; fi
+        basedOnDependencyAnalysis: false
+        showEnvVars: false
+    settings:
+      base:
+        PRODUCT_NAME: Planner Explorer
+        PRODUCT_BUNDLE_IDENTIFIER: com.syncfusion.PlannerExplorer
+        MARKETING_VERSION: "0.1"
+        CURRENT_PROJECT_VERSION: "1"
+        ENABLE_APP_SANDBOX: NO
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_FILE: Resources/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+      configs:
+        # Debug builds get their own identity so they can run next to the release app with separate settings.
+        Debug:
+          PRODUCT_BUNDLE_IDENTIFIER: com.syncfusion.PlannerExplorer.debug
+          PRODUCT_NAME: Planner Explorer Debug
+  PlannerExplorerTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [Tests/PlannerExplorerTests]
+    dependencies:
+      - target: PlannerExplorer
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.syncfusion.PlannerExplorerTests
+        BUNDLE_LOADER: "$(TEST_HOST)"
+      configs:
+        Debug:
+          TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Planner Explorer Debug.app/Contents/MacOS/Planner Explorer Debug"
+        Release:
+          TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Planner Explorer.app/Contents/MacOS/Planner Explorer"
+  PlannerExplorerUITests:
+    type: bundle.ui-testing
+    platform: macOS
+    sources:
+      - Tests/PlannerExplorerUITests
+      - path: Tests/UITestFixtures
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - target: PlannerExplorer
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.syncfusion.PlannerExplorerUITests
+        TEST_TARGET_NAME: PlannerExplorer
+schemes:
+  PlannerExplorer:
+    build:
+      targets:
+        PlannerExplorer: all
+    test:
+      config: Debug
+      targets:
+        - PlannerExplorerTests
+        - PlannerExplorerUITests

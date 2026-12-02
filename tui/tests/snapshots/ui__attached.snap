@@ -1,0 +1,40 @@
+---
+source: tui/tests/ui.rs
+expression: screen(&mut app)
+---
+ Planner Explorer  demo-repo  Filter: All  View: Source  Web: on  ?: help
+┌ 1 Folders ─────────────────────────┐┌ 3 Source  Split  Preview  .plans/bugs/BUG-glad-osprey-68KD-checkout-button-hidd┐
+│★ All items                         ││BUG-glad-osprey-68KD · open · not approved · 0/4 checked · 1 attachment         │
+│◆ spec.md                           ││                                                                                │
+│▸ .plans/                           ││1.                                                                              │
+│  ▸ bugs/ (1)                       ││                                                                                │
+│  ▸ features/                       ││## Expected result                                                              │
+│  ▸ tasks/                          ││                                                                                │
+│  src/                              ││## Actual result                                                                │
+│                                    ││                                                                                │
+│                                    ││## Fix checklist                                                                │
+│                                    ││                                                                                │
+│                                    ││- [ ] Root cause identified                                                     │
+│                                    ││- [ ] Fix implemented                                                           │
+└────────────────────────────────────┘│- [ ] Regression test added                                                     │
+┏ 2 Items · All items · All ━━━━━━━━━┓│- [ ] Verified with the steps to reproduce                                      │
+┃   BUG-glad-osprey-68KD  open 0/4   ┃│                                                                                │
+┃   Checkout button hidden           ┃│## Implementation log                                                           │
+┃                                    ┃│                                                                                │
+┃                                    ┃│<!-- Agents append one dated entry per work session, newest last. -->           │
+┃                                    ┃│![](images/screenshot.png)                                                      │
+┃                                    ┃└────────────────────────────────────────────────────────────────────────────────┘
+┃                                    ┃┌ 4 Assistant  Web: on  $0.0000 · Auto (picked when a conversation starts) ──────┐
+┃                                    ┃│Ask about the open item or spec, or press c (Complete with AI), x (Expand Spec) │
+┃                                    ┃│or p (Check Progress) in another pane. ? explains the model choice.             │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│> press 4 or Tab here to chat                                                   │
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛└────────────────────────────────────────────────────────────────────────────────┘
+ Attached images/screenshot.png (image, 136 bytes) and linked it

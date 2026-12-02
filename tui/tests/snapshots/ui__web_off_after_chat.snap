@@ -1,0 +1,40 @@
+---
+source: tui/tests/ui.rs
+expression: screen(&mut app)
+---
+ Planner Explorer  demo-repo  Filter: All  View: Source  Web: off  ?: help
+┌ 1 Folders ─────────────────────────┐┌ 3 Source  Split  Preview  spec.md ─────────────────────────────────────────────┐
+│★ All items                         ││Spec · 0 attachments in spec-assets/                                            │
+│◆ spec.md                           ││# demo-repo                                                                     │
+│▸ .plans/                           ││                                                                                │
+│  ▸ bugs/                           ││<!-- One paragraph: what this product is, who it is for and why it exists. -->  │
+│  ▸ features/                       ││                                                                                │
+│  ▸ tasks/                          ││## Purpose                                                                      │
+│  src/                              ││                                                                                │
+│                                    ││<!-- The problem, the solution, the goals and the non-goals. -->                │
+│                                    ││                                                                                │
+│                                    ││## Users                                                                        │
+│                                    ││                                                                                │
+│                                    ││<!-- Who uses it and what they need from it. -->                                │
+└────────────────────────────────────┘│                                                                                │
+┌ 2 Items · spec.md · All ───────────┐│## Requirements                                                                 │
+│The spec is open in the editor.     ││                                                                                │
+│                                    ││<!-- The main capabilities. Detailed, testable requirements go in feature items.│
+│                                    ││ -->                                                                            │
+│                                    ││                                                                                │
+│                                    ││## Architecture                                                                 │
+│                                    │└────────────────────────────────────────────────────────────────────────────────┘
+│                                    │┏ 4 Assistant  Web: off  $0.0000 · Auto · openai/gpt-6.1-sol · $4.50 / M tokens (┓
+│                                    │┃You: Is the spec complete?                                                      ┃
+│                                    │┃Hello.                                                                          ┃
+│                                    │┃                                                                                ┃
+│                                    │┃                                                                                ┃
+│                                    │┃                                                                                ┃
+│                                    │┃                                                                                ┃
+│                                    │┃                                                                                ┃
+│                                    │┃                                                                                ┃
+│                                    │┃                                                                                ┃
+│                                    │┃                                                                                ┃
+│                                    │┃>                                                                               ┃
+└────────────────────────────────────┘┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+ Web access off

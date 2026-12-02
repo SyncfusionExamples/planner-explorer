@@ -1,0 +1,40 @@
+---
+source: tui/tests/ui.rs
+expression: screen(&mut app)
+---
+ Planner Explorer  demo-repo  Filter: All  View: Source  Web: on  ?: help
+┌ 1 Folders ─────────────────────────┐┌ 3 Source  Split  Preview  .plans/features/FEAT-glad-osprey-68KD-express-checkou┐
+│★ All items                         ││FEAT-glad-osprey-68KD · proposed · not approved · 0/0 checked · 0 attachments   │
+│◆ spec.md                           ││---                                                                             │
+│▸ .plans/                           ││id: FEAT-glad-osprey-68KD                                                       │
+│  ▸ bugs/                           ││type: feature                                                                   │
+│  ▸ features/ (1)                   ││title: Express checkout                                                         │
+│  ▸ tasks/                          ││status: proposed                                                                │
+│  src/                              ││implementation: none                                                            │
+│                                    ││approved: no                                                                    │
+│                       ╔ The assistant asks (1 of 1) ═════════════════════════════════════════╗                       │
+│                       ║Who uses express checkout?                                            ║                       │
+│                       ║                                                                      ║                       │
+│                       ║> 1. Returning shoppers                                               ║                       │
+└───────────────────────║  2. Guests                                                           ║                       │
+┏ 2 Items · All items · ║  3. Both                                                             ║                       │
+┃   FEAT-glad-osprey-68K║  Other: (type your own answer)                                       ║                       │
+┃   Express checkout    ║                                                                      ║                       │
+┃                       ║↑↓ or 1–4: choose · Enter: answer · Esc: stop the run                 ║                       │
+┃                       ║                                                                      ║                       │
+┃                       ║                                                                      ║ it is for. -->        │
+┃                       ║                                                                      ║───────────────────────┘
+┃                       ║                                                                      ║/gpt-6.1-sol · $4.50 / ┐
+┃                       ║                                                                      ║                       │
+┃                       ║                                                                      ║                       │
+┃                       ╚══════════════════════════════════════════════════════════════════════╝                       │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│                                                                                │
+┃                                    ┃│> press 4 or Tab here to chat                                                   │
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛└────────────────────────────────────────────────────────────────────────────────┘
+ Complete with AI…

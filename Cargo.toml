@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+members = ["core", "tui", "windows"]
+default-members = ["core", "tui"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+repository = "https://github.com/syncfusion/planner-explorer"
+publish = false
+
+[profile.release]
+lto = true
+opt-level = "s"
+strip = "debuginfo"

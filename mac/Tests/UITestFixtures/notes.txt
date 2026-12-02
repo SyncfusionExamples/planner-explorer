@@ -1,0 +1,1 @@
+Attached text file for the UI test.
